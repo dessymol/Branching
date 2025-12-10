@@ -1,1 +1,1 @@
-"Change from branch B" 
+Combined changes from Branch a and Branch B
